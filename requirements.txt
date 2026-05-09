@@ -1,0 +1,21 @@
+# SecondBrain AI — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core AI / Semantic Search
+sentence-transformers>=2.7.0
+numpy>=1.26.0
+
+# PDF Extraction
+PyPDF2>=3.0.0
+
+# Image Processing & OCR
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# BLIP Image Captioning (HuggingFace)
+transformers>=4.40.0
+torch>=2.2.0
+
+# (torch CPU-only for Windows — saves disk space)
+# If you don't have a GPU, replace the torch line above and run:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
