@@ -11,7 +11,7 @@ SecondBrain AI understands what's *inside* your files — not just their names. 
 | Feature | Description |
 |---|---|
 | 🔍 Semantic search | Finds files by meaning, not keywords |
-| 🖼️ Image understanding | BLIP captions + OCR text extraction |
+| 🖼️ Image understanding | OCR text extraction + optional BLIP captioning|
 | 📄 PDF extraction | Full text indexing via PyPDF2 |
 | 📅 Date queries | `today`, `yesterday`, `14`, `05-05-2026` |
 | ⚡ Type shortcuts | `pdf`, `pho`, `txt`, `py` |
